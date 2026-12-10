@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">بيرسكوب المراقبة الذكي</string>
+    <string name="mode_camera">وضع كاميرا المراقبة (مرسل)</string>
+    <string name="mode_monitor">وضع شاشة المتابعة (مستقبل)</string>
+    <string name="vision_normal">الرؤية: عادية</string>
+    <string name="vision_night">الرؤية: ليلية محسّنة</string>
+    <string name="vision_thermal">الرؤية: محاكاة حرارية</string>
+    <string name="alarm_on">الإنذار الصوتي: مفعّل</string>
+    <string name="alarm_off">الإنذار الصوتي: معطّل</string>
+    <string name="mute_watching">كتم تلقائي أثناء المتابعة المباشرة</string>
+    <string name="motion_alert">⚠️ تنبيه أمني: تم رصد حركة في نطاق المراقبة!</string>
+    <string name="status_safe">الحالة الأمنية: مستقر - لا توجد حركة</string>
+</resources>
